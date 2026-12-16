@@ -107,4 +107,8 @@ The tools give your AI tool memory numbers and the names of running programs or 
 
 Please email support@ohteq.com instead of opening a GitHub issue.
 
+## Licence
+
+The files in this repository are under the [MIT licence](LICENSE). The Tabroost helper program inside the `.mcpb` release and the browser extension are not open source. They follow the [ohteq.com terms](https://ohteq.com/terms).
+
 Made by OhTeq.
