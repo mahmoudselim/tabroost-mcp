@@ -1,0 +1,15 @@
+{
+  "name": "tabroost",
+  "displayName": "Tabroost",
+  "version": "0.2.0",
+  "description": "Lets Claude ask Tabroost for browser memory before a local AI model or a render, and report its heavy jobs. Needs the Tabroost browser extension and its Windows helper.",
+  "author": {
+    "name": "OhTeq",
+    "url": "https://ohteq.com"
+  },
+  "homepage": "https://ohteq.com",
+  "keywords": ["memory", "ram", "local-ai", "browser", "mcp"],
+  "icon": "./logo.png",
+  "supportUrl": "https://ohteq.com",
+  "privacyPolicyUrl": "https://ohteq.com/privacy"
+}

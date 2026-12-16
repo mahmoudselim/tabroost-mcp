@@ -1,0 +1,15 @@
+{
+  "name": "ohteq",
+  "description": "Tools from OhTeq",
+  "owner": {
+    "name": "OhTeq",
+    "url": "https://ohteq.com"
+  },
+  "plugins": [
+    {
+      "name": "tabroost",
+      "source": "./plugins/tabroost",
+      "description": "Lets Claude ask Tabroost for browser memory before a local AI model or a render, and report its heavy jobs."
+    }
+  ]
+}

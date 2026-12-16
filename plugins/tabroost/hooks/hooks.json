@@ -1,0 +1,19 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          { "type": "command", "command": "h=\"$LOCALAPPDATA/Programs/Tabroost/tabroost-helper.exe\"; [ -x \"$h\" ] && \"$h\" hook; exit 0", "timeout": 5 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "h=\"$LOCALAPPDATA/Programs/Tabroost/tabroost-helper.exe\"; [ -x \"$h\" ] && \"$h\" hook; exit 0", "timeout": 5 }
+        ]
+      }
+    ]
+  }
+}

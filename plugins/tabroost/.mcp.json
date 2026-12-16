@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "tabroost": {
+      "command": "${LOCALAPPDATA}/Programs/Tabroost/tabroost-helper.exe",
+      "args": ["mcp"]
+    }
+  }
+}
