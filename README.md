@@ -109,6 +109,6 @@ Please email support@ohteq.com instead of opening a GitHub issue.
 
 ## Licence
 
-The files in this repository are under the [MIT licence](LICENSE). The Tabroost helper program inside the `.mcpb` release and the browser extension are not open source. They follow the [ohteq.com terms](https://ohteq.com/terms).
+The files in this repository are under the [MIT licence](LICENSE) (scope in [NOTICE](NOTICE)). The Tabroost helper program inside the `.mcpb` release and the browser extension are not open source. They follow the [ohteq.com terms](https://ohteq.com/terms).
 
 Made by OhTeq.

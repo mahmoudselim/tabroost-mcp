@@ -1,0 +1,7 @@
+Scope: this licence covers the files in this repository only (the plugin,
+its manifests, hooks, skill, server.json, README and images).
+
+It does not cover the Tabroost helper program (tabroost-helper.exe) inside
+the .mcpb files on the Releases page, or the Tabroost browser extension.
+Those are not open source. Their use follows the terms at
+https://ohteq.com/terms.
